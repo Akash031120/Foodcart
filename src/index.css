@@ -1,0 +1,214 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  margin: 1rem 1rem;
+  padding: 0.8rem 1rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border: none;
+  background-color: rgb(19, 16, 19);
+  color: white;
+  border-radius: 1rem;
+  transition: all 0.3s;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: rgb(80, 80, 80);
+}
+
+.btn-sm {
+  margin: 1rem 1rem;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border: none;
+  background-color: rgb(19, 16, 19);
+  color: white;
+  border-radius: 1rem;
+  transition: all 0.3s;
+}
+
+.btn-sm:hover {
+  cursor: pointer;
+  background-color: rgb(80, 80, 80);
+}
+
+.btn-submit {
+  font-size: 1rem;
+  background-color: rgb(49, 80, 4);
+}
+
+.btn-submit:hover {
+  color: black;
+  background-color: rgb(116, 190, 4);
+}
+
+.btn-danger-sm {
+  margin: 1rem 1rem;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border: none;
+  background-color: rgb(220, 7, 57);
+  color: white;
+  border-radius: 1rem;
+  transition: all 0.3s;
+}
+
+.btn-danger-sm:hover {
+  cursor: pointer;
+  background-color: rgb(168, 5, 5);
+}
+
+input {
+  padding: 1rem;
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.btn-delete {
+  margin: 0rem;
+  padding: 0.8rem;
+  font-size: 0.9rem;
+  background-color: rgb(230, 51, 51);
+}
+
+.btn-delete:hover {
+  cursor: pointer;
+  background-color: rgb(103, 15, 15);
+} */
+
+
+
+
+/* Add these new styles to your existing Akash.css or replace it entirely */
+
+/* General Styling for Dashboard Layout */
+.dashboard-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.summary-section {
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ccc;
+    margin-bottom: 20px;
+}
+
+.content-area {
+    display: flex;
+    gap: 20px;
+}
+
+.form-container, .product-list-section {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Product Form Styles */
+.form-container input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-container button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* Product List Styles */
+.product-list {
+    list-style: none;
+    padding: 0;
+}
+
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.product-item:last-child {
+    border-bottom: none;
+}
+
+/* --- NEW STYLES FOR IMAGE AND ALIGNMENT --- */
+.product-details-wrapper {
+    display: flex;
+    align-items: center; /* Vertically center the image and text */
+    gap: 10px;
+}
+
+.product-thumbnail {
+    width: 50px; /* Set a fixed size for the thumbnail */
+    height: 50px;
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+/* Edit/Delete Button Styles */
+.edit-btn, .delete-btn {
+    padding: 5px 10px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Edit Form Styles (Optional refinement) */
+.edit-form {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+/* ... (Ensure other edit form styles from your original CSS are also present) ... */
